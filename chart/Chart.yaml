@@ -2,7 +2,7 @@ apiVersion: v2
 name: intelowl
 description: A Helm chart for deploying IntelOwl - Open Source Intelligence Platform
 type: application
-version: 6.8.0-30-11-2026
+version: 6.8.0-07-12-2026
 appVersion: "v6.8.0"
 
 keywords:
@@ -44,7 +44,7 @@ dependencies:
 
   # ECK Operator (Elastic Cloud on Kubernetes)
   - name: eck-operator
-    version: "3.5.*"
+    version: "3.6.*"
     repository: "https://helm.elastic.co"
     condition: elasticsearch.operator.enabled
 
